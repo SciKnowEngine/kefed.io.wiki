@@ -1,3 +1,8 @@
-Welcome to the kefed.io wiki!
+This is a wiki page to act as a notebook for ongoing work on the kefed.io interface for modeling experimental designs. 
 
-* [kefeD.io DOCUMENTATION](https://github.com/SciKnowEngine/kefed.io/blob/master/KefeD%20Documentation.docx)
+This is intended as a living document to serve as a detailed record of the work being done (so that we can come back to it after a couple of months have passed and remember clearly what we did), a framework for conceptualizing and organizing our work in a coordinated way and a method of communicating between members of the team. 
+
+All pages pertaining to these items are available from links in the sidebar (&#8594;).
+
+**Links:**
+* SciKnowGraph: [https://github.com/SciKnowEngine/SciKnowGraph](https://github.com/SciKnowEngine/SciKnowGraph)
